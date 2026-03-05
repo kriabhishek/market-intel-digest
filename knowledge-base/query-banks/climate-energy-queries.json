@@ -1,0 +1,40 @@
+{
+  "rotations": [
+    {
+      "label": "Broad News + Deals",
+      "queries": [
+        "climate tech energy storage news funding deal {year}",
+        "industrial decarbonization hydrogen carbon capture announcement {year}",
+        "grid modernization utility infrastructure investment {year}",
+        "clean energy startup raised series funding round {year}"
+      ]
+    },
+    {
+      "label": "Policy + Public Markets",
+      "queries": [
+        "energy policy regulation IRA DOE FERC ruling announcement {year}",
+        "utility earnings grid infrastructure capex analyst report {year}",
+        "climate policy carbon price emissions regulation {geo} {year}",
+        "renewable energy subsidy incentive government program {geo} {year}"
+      ]
+    },
+    {
+      "label": "Tech + Product",
+      "queries": [
+        "energy storage battery technology breakthrough commercial deployment {year}",
+        "industrial automation AI robotics physical systems energy sector {year}",
+        "grid software digital twin energy management platform launch {year}",
+        "hydrogen electrolyzer fuel cell new product announcement {year}"
+      ]
+    },
+    {
+      "label": "VC + Thought Leadership",
+      "queries": [
+        "climate tech VC investor thesis energy transition blog post {year}",
+        "energy transition company acquisition merger exit IPO {year}",
+        "clean energy podcast latest episode climate investing discussion",
+        "physical AI industrial automation venture capital investment deal {year}"
+      ]
+    }
+  ]
+}

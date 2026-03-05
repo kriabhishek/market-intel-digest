@@ -1,0 +1,125 @@
+{
+  "news": [
+    {
+      "name": "Canary Media",
+      "url": "https://www.canarymedia.com",
+      "strategy": "firecrawl_scrape",
+      "priority": "high"
+    },
+    {
+      "name": "Latitude Media",
+      "url": "https://www.latitudemedia.com",
+      "strategy": "firecrawl_scrape",
+      "priority": "high"
+    },
+    {
+      "name": "Heatmap News",
+      "url": "https://www.heatmap.news",
+      "strategy": "firecrawl_scrape",
+      "priority": "high"
+    },
+    {
+      "name": "Axios Energy & Climate",
+      "url": "https://www.axios.com/energy-environment",
+      "strategy": "firecrawl_scrape",
+      "priority": "medium"
+    },
+    {
+      "name": "Halcyon Climate",
+      "url": "https://halcyonclimate.com",
+      "strategy": "firecrawl_scrape",
+      "priority": "medium"
+    },
+    {
+      "name": "Utility Dive",
+      "url": "https://www.utilitydive.com",
+      "strategy": "firecrawl_scrape",
+      "priority": "medium"
+    },
+    {
+      "name": "Bloomberg Energy",
+      "url": "https://www.bloomberg.com/energy",
+      "strategy": "exa_snippet",
+      "priority": "high",
+      "note": "Paywalled — Exa snippet only"
+    },
+    {
+      "name": "S&P Global Commodity Insights",
+      "url": "https://www.spglobal.com/commodityinsights",
+      "strategy": "exa_snippet",
+      "priority": "medium",
+      "note": "Paywalled"
+    },
+    {
+      "name": "Wood Mackenzie",
+      "url": "https://www.woodmac.com",
+      "strategy": "skip",
+      "priority": "low",
+      "note": "Fully paywalled — provide reports via local_documents"
+    }
+  ],
+  "podcasts": [
+    {
+      "name": "Catalyst with Shayle Kahn",
+      "url": "https://www.canarymedia.com/podcasts/catalyst",
+      "strategy": "show_notes",
+      "priority": "high"
+    },
+    {
+      "name": "Open Circuit",
+      "url": "https://podcasts.apple.com/us/podcast/open-circuit/id1645498993",
+      "strategy": "show_notes",
+      "priority": "medium"
+    },
+    {
+      "name": "Watt it Takes",
+      "url": "https://podcasts.apple.com/us/podcast/watt-it-takes/id1554506878",
+      "strategy": "show_notes",
+      "priority": "medium"
+    },
+    {
+      "name": "Inevitable",
+      "url": "https://podcasts.apple.com/us/podcast/inevitable/id1555075935",
+      "strategy": "show_notes",
+      "priority": "medium"
+    },
+    {
+      "name": "Electric Perspectives",
+      "url": "https://podcasts.apple.com/us/podcast/electric-perspectives/id1567883940",
+      "strategy": "show_notes",
+      "priority": "low"
+    },
+    {
+      "name": "Energy Evolution",
+      "url": "https://podcasts.apple.com/us/podcast/energy-evolution/id1489066069",
+      "strategy": "show_notes",
+      "priority": "low"
+    },
+    {
+      "name": "Everything Energy",
+      "url": "https://podcasts.apple.com/us/podcast/everything-energy/id1573832920",
+      "strategy": "show_notes",
+      "priority": "low"
+    },
+    {
+      "name": "Zero: The Climate Race",
+      "url": "https://podcasts.apple.com/us/podcast/zero/id1543322952",
+      "strategy": "show_notes",
+      "priority": "low"
+    }
+  ],
+  "blogs_and_thought_leadership": [],
+  "sec_filings": {
+    "enabled": false,
+    "tickers": []
+  },
+  "social": {
+    "twitter_accounts": [],
+    "subreddits": [
+      "r/energy",
+      "r/climatetech",
+      "r/grid"
+    ]
+  },
+  "local_documents": []
+}

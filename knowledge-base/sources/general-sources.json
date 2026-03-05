@@ -1,0 +1,14 @@
+{
+  "news": [],
+  "podcasts": [],
+  "blogs_and_thought_leadership": [],
+  "sec_filings": {
+    "enabled": false,
+    "tickers": []
+  },
+  "social": {
+    "twitter_accounts": [],
+    "subreddits": []
+  },
+  "local_documents": []
+}

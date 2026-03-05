@@ -1,0 +1,27 @@
+{
+  "user": {
+    "name": "Shashwat",
+    "firm": "SE Ventures (Schneider Electric CVC)",
+    "role": "Investment Associate",
+    "focus_sectors": ["energy-storage", "industrial-decarbonization", "grid-modernization", "physical-ai", "climate-software"],
+    "geographic_focus": ["US", "EU", "India"],
+    "investment_thesis": "Early-to-growth stage climate and energy technology. Companies addressing grid flexibility, industrial heat decarbonization, and physical AI for energy infrastructure. Strategic co-investment with Schneider Electric's industrial automation and energy management ecosystem.",
+    "what_matters": [
+      "Grid-scale storage deals and utility capex signals",
+      "Industrial decarbonization M&A and fundraises",
+      "Physical AI / automation for energy infrastructure",
+      "SE Ventures portfolio company news and adjacent deals",
+      "DOE / FERC / IRA policy updates affecting energy tech"
+    ]
+  },
+  "digest": {
+    "cadence": "daily",
+    "delivery": "local",
+    "sections": ["headlines", "public_markets", "policy", "private_markets", "tech", "podcasts"]
+  },
+  "sources_file": "climate-energy-sources.json",
+  "taxonomy_file": "climate-energy.md",
+  "query_bank_file": "climate-energy-queries.json",
+  "created_at": "2026-03-04",
+  "last_updated": "2026-03-04"
+}

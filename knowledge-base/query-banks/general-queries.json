@@ -1,0 +1,40 @@
+{
+  "rotations": [
+    {
+      "label": "Broad Discovery",
+      "queries": [
+        "{sector} startup funding news {year}",
+        "{sector} market trend analysis report {year}",
+        "{sector} company acquisition merger {year}",
+        "{sector} technology innovation breakthrough {year}"
+      ]
+    },
+    {
+      "label": "Policy + Markets",
+      "queries": [
+        "{sector} policy regulation government {geo} {year}",
+        "{sector} stock earnings analyst report {year}",
+        "{sector} industry outlook forecast {year}",
+        "{sector} subsidy incentive program {geo} {year}"
+      ]
+    },
+    {
+      "label": "Tech + Product",
+      "queries": [
+        "{sector} new product launch technology {year}",
+        "{sector} AI automation digital transformation {year}",
+        "{sector} startup demo product announcement {year}",
+        "{sector} research development breakthrough {year}"
+      ]
+    },
+    {
+      "label": "VC + Thought Leadership",
+      "queries": [
+        "{sector} venture capital investor blog thesis {year}",
+        "{sector} M&A exit IPO {year}",
+        "{sector} podcast latest episode industry expert",
+        "{sector} conference keynote insight trend {year}"
+      ]
+    }
+  ]
+}

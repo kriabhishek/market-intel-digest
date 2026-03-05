@@ -1,0 +1,27 @@
+{
+  "user": {
+    "name": "Bhavik",
+    "firm": "Prava Capital (Search Fund)",
+    "role": "Search Fund Operator",
+    "focus_sectors": ["testing-inspection-certification", "facilities-management", "staffing-workforce", "vertical-saas", "healthcare-b2b-services", "environmental-sustainability"],
+    "geographic_focus": ["India"],
+    "investment_thesis": "Acquiring a single B2B services business in India (INR 20-200 Cr revenue, 15%+ EBITDA margins). Looking for fragmented sectors with regulatory moats, recurring revenue, and consolidation potential.",
+    "what_matters": [
+      "India B2B services M&A and PE deal activity",
+      "Regulatory changes affecting compliance services (GST, BRSR, labor codes)",
+      "Founder succession and SME exit trends in India",
+      "AI disruption risk to services sectors",
+      "Public market comps for target sectors (Quess, SIS, TeamLease, NIIT)"
+    ]
+  },
+  "digest": {
+    "cadence": "weekly",
+    "delivery": "local",
+    "sections": ["headlines", "public_markets", "policy", "private_markets", "tech"]
+  },
+  "sources_file": "general-sources.json",
+  "taxonomy_file": "general.md",
+  "query_bank_file": "general-queries.json",
+  "created_at": "2026-03-04",
+  "last_updated": "2026-03-04"
+}
